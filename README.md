@@ -22,7 +22,7 @@ Quitapy es un lanzador interactivo de programas desarrollados en Python. Permite
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/braiandevcode/quitapy.git
 cd quitapy
 ```
 

@@ -1,4 +1,4 @@
-from modules.ip_to_decimal import cambiarIpADecimal
+from .modules.ip_to_decimal import cambiarIpADecimal
 
 def main():
     print("------- DIRECCION IPv4 A DECIMAL ------")

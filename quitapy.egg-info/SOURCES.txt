@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+launcher/__init_.py
+launcher/cli.py
+programas/__init__.py
+programas/ipToDecimal/__init__.py
+programas/ipToDecimal/main.py
+programas/ipToDecimal/modules/ip_to_decimal.py
+programas/ipToDecimal/modules/verify_ip_v4.py
+quitapy.egg-info/PKG-INFO
+quitapy.egg-info/SOURCES.txt
+quitapy.egg-info/dependency_links.txt
+quitapy.egg-info/entry_points.txt
+quitapy.egg-info/top_level.txt

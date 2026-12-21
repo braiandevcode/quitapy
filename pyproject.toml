@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quitapy"
+version = "0.1.0"
+description = "Interactive Python program launcher"
+requires-python = ">=3.10"
+
+[project.scripts]
+quitapy = "launcher.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["launcher*", "programas*"]

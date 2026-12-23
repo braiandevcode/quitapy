@@ -4,6 +4,10 @@ PROGRAMAS = {
     "1": {
         "nombre": "ipv4ToDecimal",
         "modulo": "programas.ipToDecimal.main"
+    },
+    "2": {
+        "nombre": "divisibilidadYresto",
+        "modulo": "programas.divisibilidadYresto.main"
     }
 }
 
